@@ -22,7 +22,7 @@ class User extends Authenticatable
         'password',
         'gender',
         'contact',
-        'usertype', // Para sa admin/user roles mo sa capstone
+        'usertype', 
     ];
 
     /**
